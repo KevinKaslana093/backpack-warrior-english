@@ -1,0 +1,13 @@
+
+player.png
+size: 2047,3974
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guangquan
+  rotate: false
+  xy: 1784, 1563
+  size: 240, 240
+  orig: 256, 256
+  offset: 9, 8
+  index: -1

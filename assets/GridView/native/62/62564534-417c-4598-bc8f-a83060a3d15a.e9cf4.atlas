@@ -1,0 +1,20 @@
+
+kphctx.png
+size: 99,44
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guang4
+  rotate: false
+  xy: 67, 4
+  size: 30, 38
+  orig: 34, 44
+  offset: 2, 3
+  index: -1
+jiantou
+  rotate: true
+  xy: 2, 2
+  size: 40, 63
+  orig: 44, 68
+  offset: 2, 3
+  index: -1

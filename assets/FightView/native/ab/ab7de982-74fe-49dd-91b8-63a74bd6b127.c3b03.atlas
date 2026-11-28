@@ -1,0 +1,146 @@
+
+player.png
+size: 2047,3974
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baodian_01
+  rotate: false
+  xy: 1290, 829
+  size: 26, 26
+  orig: 100, 100
+  offset: 37, 37
+  index: -1
+baodian_02
+  rotate: false
+  xy: 1252, 819
+  size: 36, 36
+  orig: 100, 100
+  offset: 32, 32
+  index: -1
+baodian_03
+  rotate: false
+  xy: 1318, 821
+  size: 42, 42
+  orig: 100, 100
+  offset: 29, 29
+  index: -1
+baodian_04
+  rotate: false
+  xy: 1322, 1047
+  size: 48, 48
+  orig: 100, 100
+  offset: 26, 26
+  index: -1
+baodian_05
+  rotate: false
+  xy: 1307, 981
+  size: 52, 52
+  orig: 100, 100
+  offset: 24, 24
+  index: -1
+baodian_06
+  rotate: false
+  xy: 1252, 857
+  size: 54, 54
+  orig: 100, 100
+  offset: 23, 23
+  index: -1
+baodian_07
+  rotate: false
+  xy: 1308, 865
+  size: 48, 48
+  orig: 100, 100
+  offset: 26, 26
+  index: -1
+baodian_08
+  rotate: false
+  xy: 1303, 915
+  size: 54, 54
+  orig: 100, 100
+  offset: 23, 23
+  index: -1
+baodian_09
+  rotate: false
+  xy: 1245, 913
+  size: 56, 56
+  orig: 100, 100
+  offset: 22, 22
+  index: -1
+baodian_10
+  rotate: false
+  xy: 1245, 971
+  size: 60, 60
+  orig: 100, 100
+  offset: 20, 20
+  index: -1
+baodian_11
+  rotate: false
+  xy: 1260, 1035
+  size: 60, 60
+  orig: 100, 100
+  offset: 20, 20
+  index: -1
+baodian_12
+  rotate: false
+  xy: 1196, 1033
+  size: 62, 62
+  orig: 100, 100
+  offset: 19, 19
+  index: -1
+baozha022_000
+  rotate: false
+  xy: 1102, 827
+  size: 75, 77
+  orig: 85, 85
+  offset: 5, 5
+  index: -1
+baozha022_001
+  rotate: false
+  xy: 1179, 827
+  size: 71, 77
+  orig: 85, 85
+  offset: 7, 4
+  index: -1
+baozha022_002
+  rotate: false
+  xy: 1183, 931
+  size: 60, 81
+  orig: 85, 85
+  offset: 13, 2
+  index: -1
+baozha022_003
+  rotate: false
+  xy: 1128, 1014
+  size: 66, 81
+  orig: 85, 85
+  offset: 10, 2
+  index: -1
+baozha022_004
+  rotate: false
+  xy: 1102, 906
+  size: 79, 81
+  orig: 85, 85
+  offset: 3, 2
+  index: -1
+baozha022_005
+  rotate: true
+  xy: 1020, 905
+  size: 82, 80
+  orig: 85, 85
+  offset: 2, 3
+  index: -1
+baozha022_006
+  rotate: false
+  xy: 1020, 823
+  size: 80, 80
+  orig: 85, 85
+  offset: 2, 2
+  index: -1
+hecheng02_00000
+  rotate: false
+  xy: 1020, 989
+  size: 106, 106
+  orig: 128, 128
+  offset: 11, 11
+  index: -1

@@ -1,0 +1,111 @@
+
+player.png
+size: 2047,3974
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+arm01
+  rotate: false
+  xy: 1660, 2250
+  size: 29, 39
+  orig: 31, 41
+  offset: 1, 1
+  index: -1
+arm02
+  rotate: true
+  xy: 1624, 2259
+  size: 30, 34
+  orig: 32, 36
+  offset: 1, 1
+  index: -1
+body
+  rotate: true
+  xy: 1560, 2356
+  size: 34, 54
+  orig: 36, 56
+  offset: 1, 1
+  index: -1
+car_body
+  rotate: true
+  xy: 1465, 2330
+  size: 177, 93
+  orig: 179, 95
+  offset: 1, 1
+  index: -1
+head
+  rotate: true
+  xy: 1462, 2246
+  size: 82, 85
+  orig: 84, 87
+  offset: 1, 1
+  index: -1
+hecheng02_00000
+  rotate: false
+  xy: 1336, 2292
+  size: 106, 106
+  orig: 128, 128
+  offset: 11, 11
+  index: -1
+leg01
+  rotate: false
+  xy: 1444, 2358
+  size: 19, 40
+  orig: 21, 42
+  offset: 1, 1
+  index: -1
+leg02
+  rotate: false
+  xy: 1444, 2315
+  size: 16, 41
+  orig: 18, 43
+  offset: 1, 1
+  index: -1
+pen01
+  rotate: true
+  xy: 1560, 2392
+  size: 115, 102
+  orig: 128, 128
+  offset: 13, 11
+  index: -1
+pen02_00000
+  rotate: false
+  xy: 1336, 2400
+  size: 127, 107
+  orig: 128, 128
+  offset: 0, 15
+  index: -1
+shadow
+  rotate: false
+  xy: 1624, 2291
+  size: 67, 25
+  orig: 72, 30
+  offset: 2, 2
+  index: -1
+weapon01
+  rotate: false
+  xy: 1336, 2244
+  size: 113, 46
+  orig: 115, 48
+  offset: 1, 1
+  index: -1
+weapon02
+  rotate: true
+  xy: 1664, 2399
+  size: 108, 43
+  orig: 110, 45
+  offset: 1, 1
+  index: -1
+wheel01
+  rotate: false
+  xy: 1549, 2255
+  size: 73, 73
+  orig: 75, 75
+  offset: 1, 1
+  index: -1
+wheel02
+  rotate: false
+  xy: 1624, 2318
+  size: 72, 72
+  orig: 74, 74
+  offset: 1, 1
+  index: -1

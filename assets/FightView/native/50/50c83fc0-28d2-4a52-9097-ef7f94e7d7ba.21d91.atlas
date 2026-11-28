@@ -1,0 +1,118 @@
+
+player.png
+size: 2047,3974
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+huoyan_000
+  rotate: false
+  xy: 67, 797
+  size: 63, 45
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+huoyan_001
+  rotate: false
+  xy: 132, 797
+  size: 62, 45
+  orig: 64, 64
+  offset: 1, 0
+  index: -1
+huoyan_002
+  rotate: false
+  xy: 642, 797
+  size: 61, 45
+  orig: 64, 64
+  offset: 1, 0
+  index: -1
+huoyan_003
+  rotate: false
+  xy: 516, 796
+  size: 61, 46
+  orig: 64, 64
+  offset: 1, 0
+  index: -1
+huoyan_004
+  rotate: false
+  xy: 196, 796
+  size: 62, 46
+  orig: 64, 64
+  offset: 1, 0
+  index: -1
+huoyan_005
+  rotate: false
+  xy: 260, 796
+  size: 62, 46
+  orig: 64, 64
+  offset: 1, 0
+  index: -1
+huoyan_006
+  rotate: false
+  xy: 324, 796
+  size: 62, 46
+  orig: 64, 64
+  offset: 1, 0
+  index: -1
+huoyan_007
+  rotate: false
+  xy: 2, 796
+  size: 63, 46
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+huoyan_008
+  rotate: false
+  xy: 768, 796
+  size: 60, 46
+  orig: 64, 64
+  offset: 4, 0
+  index: -1
+huoyan_009
+  rotate: false
+  xy: 830, 796
+  size: 60, 46
+  orig: 64, 64
+  offset: 3, 0
+  index: -1
+huoyan_010
+  rotate: false
+  xy: 892, 797
+  size: 60, 45
+  orig: 64, 64
+  offset: 3, 0
+  index: -1
+huoyan_011
+  rotate: false
+  xy: 579, 796
+  size: 61, 46
+  orig: 64, 64
+  offset: 2, 0
+  index: -1
+huoyan_012
+  rotate: false
+  xy: 954, 797
+  size: 60, 45
+  orig: 64, 64
+  offset: 3, 0
+  index: -1
+huoyan_013
+  rotate: false
+  xy: 388, 796
+  size: 62, 46
+  orig: 64, 64
+  offset: 1, 0
+  index: -1
+huoyan_014
+  rotate: false
+  xy: 705, 797
+  size: 61, 45
+  orig: 64, 64
+  offset: 2, 0
+  index: -1
+huoyan_015
+  rotate: false
+  xy: 452, 796
+  size: 62, 46
+  orig: 64, 64
+  offset: 1, 0
+  index: -1

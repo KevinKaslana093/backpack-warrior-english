@@ -1,0 +1,90 @@
+
+xiangzi.png
+size: 1796,674
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+light
+  rotate: true
+  xy: 644, 248
+  size: 424, 356
+  orig: 424, 356
+  offset: 0, 0
+  index: -1
+light1
+  rotate: true
+  xy: 1129, 271
+  size: 39, 51
+  orig: 46, 60
+  offset: 4, 4
+  index: -1
+light2
+  rotate: false
+  xy: 1002, 252
+  size: 44, 58
+  orig: 50, 66
+  offset: 3, 4
+  index: -1
+light3
+  rotate: true
+  xy: 1048, 253
+  size: 57, 79
+  orig: 62, 85
+  offset: 2, 3
+  index: -1
+light_hs
+  rotate: false
+  xy: 2, 6
+  size: 640, 666
+  orig: 642, 668
+  offset: 1, 1
+  index: -1
+light_js
+  rotate: true
+  xy: 644, 13
+  size: 233, 227
+  orig: 233, 227
+  offset: 0, 0
+  index: -1
+xz1_h
+  rotate: true
+  xy: 1183, 2
+  size: 308, 204
+  orig: 310, 206
+  offset: 1, 1
+  index: -1
+xz1_l
+  rotate: true
+  xy: 1601, 322
+  size: 350, 193
+  orig: 352, 195
+  offset: 1, 1
+  index: -1
+xz2_h
+  rotate: false
+  xy: 1389, 113
+  size: 352, 198
+  orig: 354, 200
+  offset: 1, 1
+  index: -1
+xz2_l
+  rotate: false
+  xy: 873, 41
+  size: 308, 205
+  orig: 310, 207
+  offset: 1, 1
+  index: -1
+xz3_h
+  rotate: true
+  xy: 1299, 313
+  size: 359, 300
+  orig: 361, 302
+  offset: 1, 1
+  index: -1
+xz3_l
+  rotate: true
+  xy: 1002, 312
+  size: 360, 295
+  orig: 362, 297
+  offset: 1, 1
+  index: -1

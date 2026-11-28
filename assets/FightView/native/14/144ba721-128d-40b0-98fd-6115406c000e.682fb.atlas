@@ -1,0 +1,90 @@
+
+player.png
+size: 2047,3974
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+b
+  rotate: true
+  xy: 626, 1230
+  size: 41, 128
+  orig: 41, 128
+  offset: 0, 0
+  index: -1
+r.1
+  rotate: true
+  xy: 713, 1141
+  size: 40, 24
+  orig: 40, 24
+  offset: 0, 0
+  index: -1
+r.2
+  rotate: false
+  xy: 739, 1135
+  size: 31, 24
+  orig: 31, 24
+  offset: 0, 0
+  index: -1
+r.t
+  rotate: true
+  xy: 626, 1157
+  size: 71, 85
+  orig: 71, 85
+  offset: 0, 0
+  index: -1
+r.tui
+  rotate: false
+  xy: 756, 1238
+  size: 17, 33
+  orig: 17, 33
+  offset: 0, 0
+  index: -1
+renshen
+  rotate: false
+  xy: 713, 1183
+  size: 31, 45
+  orig: 31, 45
+  offset: 0, 0
+  index: -1
+shadow
+  rotate: true
+  xy: 746, 1161
+  size: 67, 25
+  orig: 72, 30
+  offset: 2, 2
+  index: -1
+st
+  rotate: false
+  xy: 2, 1130
+  size: 195, 141
+  orig: 195, 141
+  offset: 0, 0
+  index: -1
+tui.1
+  rotate: true
+  xy: 541, 1197
+  size: 74, 83
+  orig: 74, 83
+  offset: 0, 0
+  index: -1
+tui.2
+  rotate: true
+  xy: 541, 1135
+  size: 60, 81
+  orig: 60, 81
+  offset: 0, 0
+  index: -1
+y
+  rotate: false
+  xy: 199, 1130
+  size: 169, 141
+  orig: 169, 141
+  offset: 0, 0
+  index: -1
+y1
+  rotate: false
+  xy: 370, 1130
+  size: 169, 141
+  orig: 169, 141
+  offset: 0, 0
+  index: -1

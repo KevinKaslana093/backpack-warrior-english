@@ -1,0 +1,167 @@
+
+player.png
+size: 2047,3974
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baozha04_000
+  rotate: false
+  xy: 47, 1930
+  size: 44, 45
+  orig: 64, 64
+  offset: 12, 9
+  index: -1
+baozha04_001
+  rotate: true
+  xy: 2, 1929
+  size: 46, 43
+  orig: 64, 64
+  offset: 9, 9
+  index: -1
+baozha04_002
+  rotate: true
+  xy: 556, 2280
+  size: 52, 51
+  orig: 64, 64
+  offset: 7, 5
+  index: -1
+baozha04_003
+  rotate: false
+  xy: 556, 2334
+  size: 56, 56
+  orig: 64, 64
+  offset: 6, 2
+  index: -1
+baozha04_004
+  rotate: false
+  xy: 550, 2002
+  size: 58, 58
+  orig: 64, 64
+  offset: 4, 2
+  index: -1
+baozha04_005
+  rotate: false
+  xy: 489, 1999
+  size: 59, 61
+  orig: 64, 64
+  offset: 3, 0
+  index: -1
+baozha04_006
+  rotate: false
+  xy: 549, 1937
+  size: 60, 60
+  orig: 64, 64
+  offset: 2, 1
+  index: -1
+baozha04_007
+  rotate: false
+  xy: 426, 1960
+  size: 61, 61
+  orig: 64, 64
+  offset: 2, 1
+  index: -1
+baozha04_008
+  rotate: true
+  xy: 366, 1959
+  size: 62, 58
+  orig: 64, 64
+  offset: 1, 6
+  index: -1
+baozha04_009
+  rotate: true
+  xy: 489, 1936
+  size: 61, 58
+  orig: 64, 64
+  offset: 1, 6
+  index: -1
+baozha04_010
+  rotate: false
+  xy: 556, 2392
+  size: 57, 57
+  orig: 64, 64
+  offset: 1, 7
+  index: -1
+baozha04_011
+  rotate: true
+  xy: 93, 1937
+  size: 38, 53
+  orig: 64, 64
+  offset: 1, 9
+  index: -1
+baozha04_012
+  rotate: true
+  xy: 148, 1944
+  size: 31, 50
+  orig: 64, 64
+  offset: 1, 12
+  index: -1
+baozha04_013
+  rotate: true
+  xy: 148, 1930
+  size: 12, 19
+  orig: 64, 64
+  offset: 1, 36
+  index: -1
+baozha04_015
+  rotate: true
+  xy: 93, 1929
+  size: 6, 3
+  orig: 64, 64
+  offset: 8, 52
+  index: -1
+glow
+  rotate: false
+  xy: 300, 1957
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+guangci
+  rotate: false
+  xy: 2, 2199
+  size: 247, 250
+  orig: 256, 256
+  offset: 9, 5
+  index: -1
+smokeyan_000
+  rotate: true
+  xy: 2, 1977
+  size: 220, 145
+  orig: 341, 256
+  offset: 67, 59
+  index: -1
+smokeyan_001
+  rotate: true
+  xy: 149, 1978
+  size: 219, 149
+  orig: 341, 256
+  offset: 69, 56
+  index: -1
+smokeyan_002
+  rotate: true
+  xy: 251, 2232
+  size: 217, 155
+  orig: 341, 256
+  offset: 71, 52
+  index: -1
+smokeyan_003
+  rotate: true
+  xy: 300, 2023
+  size: 207, 149
+  orig: 341, 256
+  offset: 74, 55
+  index: -1
+smokeyan_004
+  rotate: true
+  xy: 408, 2254
+  size: 195, 146
+  orig: 341, 256
+  offset: 81, 58
+  index: -1
+smokeyan_005
+  rotate: true
+  xy: 451, 2062
+  size: 190, 139
+  orig: 341, 256
+  offset: 85, 61
+  index: -1

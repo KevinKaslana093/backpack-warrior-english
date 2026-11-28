@@ -1,0 +1,83 @@
+
+player.png
+size: 2047,3974
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+arm01
+  rotate: true
+  xy: 940, 2752
+  size: 24, 41
+  orig: 26, 43
+  offset: 1, 1
+  index: -1
+arm02
+  rotate: false
+  xy: 898, 2542
+  size: 27, 38
+  orig: 29, 40
+  offset: 1, 1
+  index: -1
+body
+  rotate: false
+  xy: 949, 2973
+  size: 36, 53
+  orig: 38, 55
+  offset: 1, 1
+  index: -1
+head
+  rotate: false
+  xy: 871, 2945
+  size: 76, 81
+  orig: 78, 83
+  offset: 1, 1
+  index: -1
+leg01
+  rotate: false
+  xy: 927, 2538
+  size: 16, 41
+  orig: 18, 43
+  offset: 1, 1
+  index: -1
+leg02
+  rotate: true
+  xy: 949, 2958
+  size: 13, 42
+  orig: 15, 44
+  offset: 1, 1
+  index: -1
+shadow
+  rotate: true
+  xy: 871, 2513
+  size: 67, 25
+  orig: 72, 30
+  offset: 2, 2
+  index: -1
+weapon_1/w1_1
+  rotate: true
+  xy: 940, 2778
+  size: 165, 46
+  orig: 167, 48
+  offset: 1, 1
+  index: -1
+weapon_2/w2_1
+  rotate: true
+  xy: 930, 2581
+  size: 168, 53
+  orig: 168, 53
+  offset: 0, 0
+  index: -1
+weapon_3/w3_1
+  rotate: true
+  xy: 871, 2582
+  size: 167, 57
+  orig: 167, 57
+  offset: 0, 0
+  index: -1
+weapon_4/w4_1
+  rotate: true
+  xy: 871, 2751
+  size: 192, 67
+  orig: 192, 67
+  offset: 0, 0
+  index: -1

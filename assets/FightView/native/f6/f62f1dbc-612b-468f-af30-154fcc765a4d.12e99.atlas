@@ -1,0 +1,69 @@
+
+player.png
+size: 2047,3974
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baozha02_01
+  rotate: true
+  xy: 855, 492
+  size: 164, 162
+  orig: 170, 170
+  offset: 4, 0
+  index: -1
+baozha02_02
+  rotate: true
+  xy: 687, 488
+  size: 168, 166
+  orig: 170, 170
+  offset: 2, 0
+  index: -1
+baozha02_03
+  rotate: false
+  xy: 2, 486
+  size: 170, 170
+  orig: 170, 170
+  offset: 0, 0
+  index: -1
+baozha02_04
+  rotate: true
+  xy: 346, 486
+  size: 170, 169
+  orig: 170, 170
+  offset: 0, 1
+  index: -1
+baozha02_05
+  rotate: false
+  xy: 517, 486
+  size: 168, 170
+  orig: 170, 170
+  offset: 2, 0
+  index: -1
+baozha02_06
+  rotate: false
+  xy: 174, 486
+  size: 170, 170
+  orig: 170, 170
+  offset: 0, 0
+  index: -1
+baozha02_07
+  rotate: false
+  xy: 1019, 496
+  size: 160, 160
+  orig: 170, 170
+  offset: 4, 2
+  index: -1
+baozha02_08
+  rotate: true
+  xy: 1181, 512
+  size: 144, 104
+  orig: 170, 170
+  offset: 6, 54
+  index: -1
+baozha02_09
+  rotate: true
+  xy: 1287, 540
+  size: 116, 88
+  orig: 170, 170
+  offset: 24, 66
+  index: -1

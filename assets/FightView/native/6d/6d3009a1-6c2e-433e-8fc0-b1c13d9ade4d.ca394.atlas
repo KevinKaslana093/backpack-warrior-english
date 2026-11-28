@@ -1,0 +1,62 @@
+
+player.png
+size: 2047,3974
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: true
+  xy: 805, 1789
+  size: 49, 33
+  orig: 51, 35
+  offset: 1, 1
+  index: -1
+head
+  rotate: true
+  xy: 840, 1796
+  size: 42, 41
+  orig: 44, 43
+  offset: 1, 1
+  index: -1
+leg01
+  rotate: true
+  xy: 841, 1763
+  size: 9, 18
+  orig: 11, 20
+  offset: 1, 1
+  index: -1
+leg02
+  rotate: false
+  xy: 867, 1779
+  size: 14, 15
+  orig: 16, 17
+  offset: 1, 1
+  index: -1
+leg03
+  rotate: false
+  xy: 841, 1774
+  size: 10, 20
+  orig: 12, 22
+  offset: 1, 1
+  index: -1
+leg04
+  rotate: false
+  xy: 853, 1776
+  size: 12, 18
+  orig: 14, 20
+  offset: 1, 1
+  index: -1
+shadow
+  rotate: true
+  xy: 778, 1771
+  size: 67, 25
+  orig: 72, 30
+  offset: 2, 2
+  index: -1
+tail
+  rotate: true
+  xy: 805, 1765
+  size: 22, 34
+  orig: 22, 36
+  offset: 0, 1
+  index: -1

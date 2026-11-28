@@ -1,0 +1,27 @@
+
+jiantou.png
+size: 352,244
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+arrow
+  rotate: false
+  xy: 242, 43
+  size: 75, 89
+  orig: 89, 107
+  offset: 7, 12
+  index: -1
+glow01
+  rotate: false
+  xy: 242, 134
+  size: 106, 106
+  orig: 128, 128
+  offset: 11, 11
+  index: -1
+ss
+  rotate: false
+  xy: 2, 2
+  size: 238, 238
+  orig: 256, 256
+  offset: 9, 9
+  index: -1

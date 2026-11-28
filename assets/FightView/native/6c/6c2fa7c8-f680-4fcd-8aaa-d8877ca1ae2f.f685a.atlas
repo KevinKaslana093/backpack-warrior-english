@@ -1,0 +1,41 @@
+
+player.png
+size: 2047,3974
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+daodan
+  rotate: true
+  xy: 1375, 1892
+  size: 64, 40
+  orig: 64, 40
+  offset: 0, 0
+  index: -1
+tuowei_01
+  rotate: false
+  xy: 1589, 1878
+  size: 166, 37
+  orig: 200, 50
+  offset: 29, 7
+  index: -1
+tuowei_02
+  rotate: false
+  xy: 1593, 1919
+  size: 162, 37
+  orig: 200, 50
+  offset: 31, 7
+  index: -1
+tuowei_03
+  rotate: false
+  xy: 1417, 1917
+  size: 174, 39
+  orig: 200, 50
+  offset: 22, 6
+  index: -1
+tuowei_04
+  rotate: false
+  xy: 1417, 1877
+  size: 170, 38
+  orig: 200, 50
+  offset: 25, 6
+  index: -1

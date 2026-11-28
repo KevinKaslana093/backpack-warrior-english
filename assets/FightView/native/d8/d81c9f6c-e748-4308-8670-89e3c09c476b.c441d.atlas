@@ -1,0 +1,90 @@
+
+player.png
+size: 2047,3974
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+arm01
+  rotate: true
+  xy: 1271, 706
+  size: 28, 39
+  orig: 30, 41
+  offset: 1, 1
+  index: -1
+arm02
+  rotate: false
+  xy: 1330, 663
+  size: 28, 33
+  orig: 30, 35
+  offset: 1, 1
+  index: -1
+body
+  rotate: true
+  xy: 1206, 662
+  size: 33, 53
+  orig: 35, 55
+  offset: 1, 1
+  index: -1
+head
+  rotate: false
+  xy: 1184, 732
+  size: 80, 81
+  orig: 82, 83
+  offset: 1, 1
+  index: -1
+kaihuo_01
+  rotate: true
+  xy: 1266, 736
+  size: 29, 46
+  orig: 128, 64
+  offset: 7, 11
+  index: -1
+kaihuo_02
+  rotate: true
+  xy: 1314, 698
+  size: 67, 56
+  orig: 128, 64
+  offset: 7, 4
+  index: -1
+kaihuo_03
+  rotate: false
+  xy: 1266, 767
+  size: 87, 46
+  orig: 128, 64
+  offset: 8, 8
+  index: -1
+kaihuo_04
+  rotate: false
+  xy: 1184, 697
+  size: 85, 33
+  orig: 128, 64
+  offset: 10, 15
+  index: -1
+leg01
+  rotate: true
+  xy: 1122, 666
+  size: 18, 39
+  orig: 20, 41
+  offset: 1, 1
+  index: -1
+leg02
+  rotate: true
+  xy: 1163, 669
+  size: 15, 41
+  orig: 17, 43
+  offset: 1, 1
+  index: -1
+shadow
+  rotate: false
+  xy: 1261, 670
+  size: 67, 25
+  orig: 72, 30
+  offset: 2, 2
+  index: -1
+weapon
+  rotate: true
+  xy: 1122, 686
+  size: 127, 60
+  orig: 129, 62
+  offset: 1, 1
+  index: -1

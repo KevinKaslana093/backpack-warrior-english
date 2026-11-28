@@ -1,0 +1,27 @@
+
+player.png
+size: 2047,3974
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+at_fxxian
+  rotate: false
+  xy: 1260, 1728
+  size: 71, 186
+  orig: 92, 200
+  offset: 11, 4
+  index: -1
+feifu
+  rotate: false
+  xy: 1260, 1648
+  size: 109, 78
+  orig: 109, 78
+  offset: 0, 0
+  index: -1
+fuzi_00000
+  rotate: true
+  xy: 1005, 1660
+  size: 254, 253
+  orig: 256, 256
+  offset: 2, 3
+  index: -1

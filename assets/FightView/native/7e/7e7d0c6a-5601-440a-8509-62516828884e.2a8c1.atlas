@@ -1,0 +1,34 @@
+
+player.png
+size: 2047,3974
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baodian05_01
+  rotate: false
+  xy: 1834, 2846
+  size: 114, 116
+  orig: 128, 128
+  offset: 14, 0
+  index: -1
+baodian05_02
+  rotate: false
+  xy: 1710, 2836
+  size: 122, 126
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+baodian05_03
+  rotate: false
+  xy: 1454, 2834
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+baodian05_04
+  rotate: false
+  xy: 1584, 2834
+  size: 124, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1

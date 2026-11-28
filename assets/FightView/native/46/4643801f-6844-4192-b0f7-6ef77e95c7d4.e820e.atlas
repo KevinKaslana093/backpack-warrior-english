@@ -1,0 +1,41 @@
+
+player.png
+size: 2047,3974
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+daoguang0001
+  rotate: true
+  xy: 531, 2455
+  size: 132, 75
+  orig: 160, 180
+  offset: 5, 6
+  index: -1
+daoguang0002
+  rotate: true
+  xy: 2, 2456
+  size: 131, 157
+  orig: 160, 180
+  offset: 10, 15
+  index: -1
+daoguang0004
+  rotate: false
+  xy: 161, 2471
+  size: 137, 116
+  orig: 160, 180
+  offset: 16, 55
+  index: -1
+daoguang0006
+  rotate: true
+  xy: 300, 2458
+  size: 129, 116
+  orig: 160, 180
+  offset: 19, 56
+  index: -1
+daoguang0008
+  rotate: true
+  xy: 418, 2455
+  size: 132, 111
+  orig: 160, 180
+  offset: 18, 57
+  index: -1

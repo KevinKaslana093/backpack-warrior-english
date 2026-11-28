@@ -1,0 +1,125 @@
+
+player.png
+size: 2047,3974
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/catapult_1/body
+  rotate: false
+  xy: 428, 1588
+  size: 182, 157
+  orig: 184, 159
+  offset: 1, 1
+  index: -1
+images/catapult_1/weapon
+  rotate: false
+  xy: 390, 1426
+  size: 172, 160
+  orig: 174, 162
+  offset: 1, 1
+  index: -1
+images/catapult_1/wheel01
+  rotate: false
+  xy: 2, 1474
+  size: 63, 63
+  orig: 65, 65
+  offset: 1, 1
+  index: -1
+images/catapult_1/wheel02
+  rotate: false
+  xy: 2, 1409
+  size: 63, 63
+  orig: 65, 65
+  offset: 1, 1
+  index: -1
+images/catapult_2/body_2
+  rotate: false
+  xy: 2, 1732
+  size: 219, 191
+  orig: 219, 191
+  offset: 0, 0
+  index: -1
+images/catapult_2/weapon_2
+  rotate: false
+  xy: 207, 1416
+  size: 181, 175
+  orig: 181, 175
+  offset: 0, 0
+  index: -1
+images/catapult_2/wheel_2.1
+  rotate: false
+  xy: 67, 1418
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+images/catapult_2/wheel_2.2
+  rotate: false
+  xy: 128, 1479
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+images/catapult_3/body_3
+  rotate: false
+  xy: 223, 1593
+  size: 203, 152
+  orig: 203, 152
+  offset: 0, 0
+  index: -1
+images/catapult_3/weapon_3
+  rotate: false
+  xy: 424, 1747
+  size: 198, 176
+  orig: 198, 176
+  offset: 0, 0
+  index: -1
+images/catapult_3/wheel_3.1
+  rotate: false
+  xy: 67, 1478
+  size: 59, 59
+  orig: 59, 59
+  offset: 0, 0
+  index: -1
+images/catapult_3/wheel_3.2
+  rotate: false
+  xy: 564, 1528
+  size: 58, 58
+  orig: 59, 59
+  offset: 0, 1
+  index: -1
+images/catapult_4/body_4
+  rotate: false
+  xy: 2, 1539
+  size: 203, 191
+  orig: 203, 191
+  offset: 0, 0
+  index: -1
+images/catapult_4/weapon_4
+  rotate: false
+  xy: 223, 1747
+  size: 199, 176
+  orig: 199, 176
+  offset: 0, 0
+  index: -1
+images/catapult_4/wheel_4.1
+  rotate: false
+  xy: 564, 1468
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+images/catapult_4/wheel_4.2
+  rotate: false
+  xy: 564, 1408
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+images/shadow
+  rotate: false
+  xy: 390, 1399
+  size: 67, 25
+  orig: 72, 30
+  offset: 2, 2
+  index: -1

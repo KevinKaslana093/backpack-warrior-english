@@ -1,0 +1,300 @@
+
+player.png
+size: 2047,3974
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Explosion 012 Up MIX_00001
+  rotate: true
+  xy: 2, 3
+  size: 12, 11
+  orig: 100, 100
+  offset: 41, 26
+  index: -1
+Explosion 012 Up MIX_00005
+  rotate: true
+  xy: 1873, 189
+  size: 49, 50
+  orig: 100, 100
+  offset: 20, 26
+  index: -1
+Explosion 012 Up MIX_00009
+  rotate: true
+  xy: 1927, 171
+  size: 67, 57
+  orig: 100, 100
+  offset: 8, 26
+  index: -1
+Explosion 012 Up MIX_00013
+  rotate: true
+  xy: 1867, 93
+  size: 70, 58
+  orig: 100, 100
+  offset: 6, 26
+  index: -1
+Explosion 012 Up MIX_00017
+  rotate: true
+  xy: 1813, 165
+  size: 73, 58
+  orig: 100, 100
+  offset: 4, 26
+  index: -1
+Explosion 012 Up MIX_00021
+  rotate: true
+  xy: 1806, 86
+  size: 74, 59
+  orig: 100, 100
+  offset: 4, 26
+  index: -1
+Explosion 012 Up MIX_00025
+  rotate: true
+  xy: 1752, 162
+  size: 76, 59
+  orig: 100, 100
+  offset: 3, 26
+  index: -1
+Explosion 012 Up MIX_00029
+  rotate: true
+  xy: 1744, 58
+  size: 76, 60
+  orig: 100, 100
+  offset: 3, 26
+  index: -1
+Explosion 012 Up MIX_00033
+  rotate: true
+  xy: 1682, 57
+  size: 77, 60
+  orig: 100, 100
+  offset: 2, 26
+  index: -1
+baozha_000
+  rotate: false
+  xy: 616, 5
+  size: 99, 103
+  orig: 128, 128
+  offset: 17, 2
+  index: -1
+baozha_001
+  rotate: true
+  xy: 506, 2
+  size: 104, 108
+  orig: 128, 128
+  offset: 15, 2
+  index: -1
+baozha_002
+  rotate: true
+  xy: 717, 2
+  size: 108, 112
+  orig: 128, 128
+  offset: 13, 4
+  index: -1
+baozha_003
+  rotate: false
+  xy: 1465, 2
+  size: 112, 117
+  orig: 128, 128
+  offset: 11, 3
+  index: -1
+baozha_004
+  rotate: false
+  xy: 1394, 121
+  size: 116, 117
+  orig: 128, 128
+  offset: 8, 4
+  index: -1
+baozha_005
+  rotate: false
+  xy: 1275, 119
+  size: 117, 119
+  orig: 128, 128
+  offset: 8, 4
+  index: -1
+baozha_006
+  rotate: true
+  xy: 1155, 117
+  size: 121, 118
+  orig: 128, 128
+  offset: 6, 5
+  index: -1
+baozha_007
+  rotate: true
+  xy: 1034, 116
+  size: 122, 119
+  orig: 128, 128
+  offset: 4, 5
+  index: -1
+baozha_008
+  rotate: true
+  xy: 965, 2
+  size: 111, 119
+  orig: 128, 128
+  offset: 4, 7
+  index: -1
+baozha_009
+  rotate: true
+  xy: 1346, 4
+  size: 113, 117
+  orig: 128, 128
+  offset: 1, 10
+  index: -1
+baozha_010
+  rotate: false
+  xy: 393, 2
+  size: 111, 95
+  orig: 128, 128
+  offset: 2, 29
+  index: -1
+baozha_011
+  rotate: true
+  xy: 831, 2
+  size: 108, 69
+  orig: 128, 128
+  offset: 4, 29
+  index: -1
+baozha_012
+  rotate: true
+  xy: 902, 2
+  size: 108, 61
+  orig: 128, 128
+  offset: 4, 35
+  index: -1
+baozha_013
+  rotate: true
+  xy: 93, 4
+  size: 87, 53
+  orig: 128, 128
+  offset: 22, 41
+  index: -1
+baozha_014
+  rotate: true
+  xy: 1749, 4
+  size: 52, 43
+  orig: 128, 128
+  offset: 25, 40
+  index: -1
+baozha_015
+  rotate: true
+  xy: 1628, 7
+  size: 24, 40
+  orig: 128, 128
+  offset: 52, 42
+  index: -1
+body
+  rotate: false
+  xy: 178, 99
+  size: 294, 139
+  orig: 296, 141
+  offset: 1, 1
+  index: -1
+glow
+  rotate: false
+  xy: 1871, 20
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+gun01
+  rotate: false
+  xy: 1579, 5
+  size: 47, 26
+  orig: 49, 28
+  offset: 1, 1
+  index: -1
+gun02
+  rotate: false
+  xy: 1794, 5
+  size: 75, 51
+  orig: 77, 54
+  offset: 1, 2
+  index: -1
+gun_base
+  rotate: false
+  xy: 1927, 132
+  size: 50, 37
+  orig: 52, 39
+  offset: 1, 1
+  index: -1
+head
+  rotate: true
+  xy: 93, 93
+  size: 145, 83
+  orig: 147, 85
+  offset: 1, 1
+  index: -1
+kaihuo01
+  rotate: true
+  xy: 913, 115
+  size: 123, 119
+  orig: 128, 128
+  offset: 0, 5
+  index: -1
+kuijia01
+  rotate: false
+  xy: 1086, 2
+  size: 258, 112
+  orig: 260, 114
+  offset: 1, 1
+  index: -1
+kuijia02
+  rotate: true
+  xy: 474, 108
+  size: 130, 114
+  orig: 132, 116
+  offset: 1, 1
+  index: -1
+paodan_000
+  rotate: true
+  xy: 1682, 2
+  size: 53, 65
+  orig: 170, 256
+  offset: 56, 2
+  index: -1
+paodan_001
+  rotate: false
+  xy: 590, 110
+  size: 66, 128
+  orig: 170, 256
+  offset: 53, 3
+  index: -1
+paodan_002
+  rotate: false
+  xy: 2, 17
+  size: 89, 221
+  orig: 170, 256
+  offset: 45, 4
+  index: -1
+paodan_003
+  rotate: true
+  xy: 1512, 136
+  size: 102, 238
+  orig: 170, 256
+  offset: 35, 0
+  index: -1
+paodan_004
+  rotate: true
+  xy: 658, 112
+  size: 126, 253
+  orig: 170, 256
+  offset: 22, 2
+  index: -1
+paodan_005
+  rotate: true
+  xy: 148, 11
+  size: 80, 243
+  orig: 170, 256
+  offset: 52, 5
+  index: -1
+smoke_gun
+  rotate: true
+  xy: 1927, 86
+  size: 44, 49
+  orig: 46, 51
+  offset: 1, 1
+  index: -1
+wheel
+  rotate: false
+  xy: 1579, 33
+  size: 101, 101
+  orig: 101, 101
+  offset: 0, 0
+  index: -1

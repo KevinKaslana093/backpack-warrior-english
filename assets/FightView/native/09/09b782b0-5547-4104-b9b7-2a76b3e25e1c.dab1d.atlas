@@ -1,0 +1,34 @@
+
+player.png
+size: 2047,3974
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+firestone
+  rotate: false
+  xy: 1708, 1817
+  size: 52, 54
+  orig: 52, 54
+  offset: 0, 0
+  index: -1
+huoqiu_000
+  rotate: false
+  xy: 1375, 1808
+  size: 112, 63
+  orig: 126, 73
+  offset: 9, 6
+  index: -1
+huoqiu_001
+  rotate: false
+  xy: 1602, 1809
+  size: 104, 62
+  orig: 126, 73
+  offset: 15, 6
+  index: -1
+huoqiu_002
+  rotate: false
+  xy: 1489, 1809
+  size: 111, 62
+  orig: 126, 73
+  offset: 10, 6
+  index: -1

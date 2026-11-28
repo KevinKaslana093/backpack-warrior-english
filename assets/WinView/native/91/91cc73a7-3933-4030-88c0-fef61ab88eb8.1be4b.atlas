@@ -1,0 +1,69 @@
+
+shengli.png
+size: 1378,623
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+cd
+  rotate: false
+  xy: 601, 330
+  size: 630, 291
+  orig: 630, 291
+  offset: 0, 0
+  index: -1
+ds
+  rotate: false
+  xy: 601, 192
+  size: 518, 136
+  orig: 520, 138
+  offset: 1, 1
+  index: -1
+guang
+  rotate: false
+  xy: 2, 11
+  size: 597, 610
+  orig: 605, 612
+  offset: 4, 1
+  index: -1
+lb1
+  rotate: false
+  xy: 601, 23
+  size: 233, 167
+  orig: 236, 169
+  offset: 2, 1
+  index: -1
+lb2
+  rotate: true
+  xy: 1233, 372
+  size: 249, 143
+  orig: 251, 145
+  offset: 1, 1
+  index: -1
+lb3
+  rotate: false
+  xy: 836, 23
+  size: 233, 167
+  orig: 236, 169
+  offset: 1, 1
+  index: -1
+lb4
+  rotate: false
+  xy: 1121, 185
+  size: 249, 143
+  orig: 251, 145
+  offset: 1, 1
+  index: -1
+sl
+  rotate: true
+  xy: 1246, 2
+  size: 181, 109
+  orig: 183, 111
+  offset: 1, 1
+  index: -1
+xx
+  rotate: true
+  xy: 1071, 2
+  size: 181, 173
+  orig: 183, 175
+  offset: 1, 1
+  index: -1

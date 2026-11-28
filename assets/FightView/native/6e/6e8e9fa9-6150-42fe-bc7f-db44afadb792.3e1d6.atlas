@@ -1,0 +1,160 @@
+
+player.png
+size: 2047,3974
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+arm01
+  rotate: true
+  xy: 288, 2741
+  size: 17, 35
+  orig: 19, 37
+  offset: 1, 1
+  index: -1
+arm02
+  rotate: false
+  xy: 285, 2760
+  size: 41, 17
+  orig: 43, 19
+  offset: 1, 1
+  index: -1
+body
+  rotate: true
+  xy: 430, 2760
+  size: 37, 58
+  orig: 39, 60
+  offset: 1, 1
+  index: -1
+head
+  rotate: true
+  xy: 132, 2754
+  size: 77, 110
+  orig: 79, 112
+  offset: 1, 1
+  index: -1
+horse
+  rotate: false
+  xy: 2, 2749
+  size: 128, 82
+  orig: 128, 82
+  offset: 0, 0
+  index: -1
+horse_leg01
+  rotate: true
+  xy: 244, 2739
+  size: 16, 42
+  orig: 18, 44
+  offset: 1, 1
+  index: -1
+horse_leg02
+  rotate: true
+  xy: 504, 2744
+  size: 14, 43
+  orig: 16, 45
+  offset: 1, 1
+  index: -1
+horse_leg03
+  rotate: true
+  xy: 132, 2740
+  size: 12, 44
+  orig: 14, 46
+  offset: 1, 1
+  index: -1
+horse_leg04
+  rotate: true
+  xy: 426, 2742
+  size: 16, 42
+  orig: 18, 44
+  offset: 1, 1
+  index: -1
+horse_tail
+  rotate: true
+  xy: 470, 2743
+  size: 15, 32
+  orig: 17, 34
+  offset: 1, 1
+  index: -1
+leg01
+  rotate: true
+  xy: 244, 2757
+  size: 20, 39
+  orig: 22, 41
+  offset: 1, 1
+  index: -1
+line
+  rotate: false
+  xy: 430, 2799
+  size: 128, 32
+  orig: 128, 32
+  offset: 0, 0
+  index: -1
+shadow
+  rotate: false
+  xy: 490, 2772
+  size: 67, 25
+  orig: 72, 30
+  offset: 2, 2
+  index: -1
+smoke_01
+  rotate: false
+  xy: 328, 2771
+  size: 100, 6
+  orig: 128, 16
+  offset: 27, 0
+  index: -1
+smoke_02
+  rotate: false
+  xy: 490, 2760
+  size: 66, 10
+  orig: 128, 16
+  offset: 60, 0
+  index: -1
+smoke_03
+  rotate: true
+  xy: 560, 2741
+  size: 90, 10
+  orig: 128, 16
+  offset: 35, 0
+  index: -1
+smoke_04
+  rotate: false
+  xy: 325, 2744
+  size: 93, 9
+  orig: 128, 16
+  offset: 30, 0
+  index: -1
+smoke_05
+  rotate: false
+  xy: 2, 2739
+  size: 78, 8
+  orig: 128, 16
+  offset: 31, 0
+  index: -1
+smoke_06
+  rotate: false
+  xy: 328, 2755
+  size: 96, 14
+  orig: 128, 16
+  offset: 20, 0
+  index: -1
+smoke_07
+  rotate: false
+  xy: 82, 2743
+  size: 46, 4
+  orig: 128, 16
+  offset: 11, 0
+  index: -1
+smoke_08
+  rotate: false
+  xy: 504, 2739
+  size: 21, 3
+  orig: 128, 16
+  offset: 1, 0
+  index: -1
+weapon
+  rotate: false
+  xy: 244, 2779
+  size: 184, 52
+  orig: 186, 54
+  offset: 1, 1
+  index: -1

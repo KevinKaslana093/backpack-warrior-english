@@ -1,0 +1,41 @@
+
+qiangdilaixi.png
+size: 1704,434
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bt
+  rotate: false
+  xy: 2, 2
+  size: 820, 243
+  orig: 824, 246
+  offset: 2, 2
+  index: -1
+ds
+  rotate: false
+  xy: 824, 13
+  size: 810, 177
+  orig: 812, 179
+  offset: 1, 1
+  index: -1
+qg2
+  rotate: true
+  xy: 1273, 192
+  size: 126, 115
+  orig: 132, 121
+  offset: 3, 3
+  index: -1
+qiangdilaixi
+  rotate: false
+  xy: 1273, 320
+  size: 429, 112
+  orig: 431, 114
+  offset: 1, 1
+  index: -1
+xian
+  rotate: false
+  xy: 2, 247
+  size: 1269, 185
+  orig: 1271, 187
+  offset: 1, 1
+  index: -1

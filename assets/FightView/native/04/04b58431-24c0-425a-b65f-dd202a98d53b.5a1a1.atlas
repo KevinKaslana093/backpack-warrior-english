@@ -1,0 +1,62 @@
+
+player.png
+size: 2047,3974
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+changqiang_000
+  rotate: false
+  xy: 897, 1491
+  size: 88, 17
+  orig: 256, 64
+  offset: 3, 24
+  index: -1
+changqiang_001
+  rotate: false
+  xy: 897, 1433
+  size: 109, 56
+  orig: 256, 64
+  offset: 10, 4
+  index: -1
+changqiang_002
+  rotate: true
+  xy: 897, 1281
+  size: 150, 57
+  orig: 256, 64
+  offset: 16, 3
+  index: -1
+changqiang_003
+  rotate: true
+  xy: 949, 1076
+  size: 185, 49
+  orig: 256, 64
+  offset: 20, 8
+  index: -1
+changqiang_004
+  rotate: true
+  xy: 944, 848
+  size: 226, 50
+  orig: 256, 64
+  offset: 27, 8
+  index: -1
+changqiang_005
+  rotate: true
+  xy: 897, 887
+  size: 206, 45
+  orig: 256, 64
+  offset: 47, 15
+  index: -1
+changqiang_006
+  rotate: true
+  xy: 897, 1095
+  size: 184, 50
+  orig: 256, 64
+  offset: 68, 11
+  index: -1
+changqiang_007
+  rotate: true
+  xy: 956, 1263
+  size: 168, 49
+  orig: 256, 64
+  offset: 83, 11
+  index: -1

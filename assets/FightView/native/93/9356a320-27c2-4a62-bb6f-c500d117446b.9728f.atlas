@@ -1,0 +1,146 @@
+
+player.png
+size: 2047,3974
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+stone/stone_000
+  rotate: false
+  xy: 1098, 3429
+  size: 63, 63
+  orig: 64, 64
+  offset: 1, 1
+  index: -1
+stone/stone_001
+  rotate: true
+  xy: 1104, 3366
+  size: 61, 57
+  orig: 64, 64
+  offset: 3, 5
+  index: -1
+stone/stone_002
+  rotate: false
+  xy: 1224, 3340
+  size: 58, 57
+  orig: 64, 64
+  offset: 3, 5
+  index: -1
+stone/stone_003
+  rotate: false
+  xy: 1104, 3318
+  size: 39, 46
+  orig: 64, 64
+  offset: 12, 8
+  index: -1
+yan0/yan_000
+  rotate: true
+  xy: 1149, 3496
+  size: 106, 113
+  orig: 128, 128
+  offset: 5, 5
+  index: -1
+yan0/yan_001
+  rotate: false
+  xy: 1152, 3604
+  size: 118, 118
+  orig: 128, 128
+  offset: 5, 4
+  index: -1
+yan0/yan_002
+  rotate: false
+  xy: 1031, 3721
+  size: 119, 116
+  orig: 128, 128
+  offset: 6, 8
+  index: -1
+yan0/yan_003
+  rotate: false
+  xy: 910, 3612
+  size: 118, 105
+  orig: 128, 128
+  offset: 4, 17
+  index: -1
+yan0/yan_004
+  rotate: false
+  xy: 1031, 3613
+  size: 118, 106
+  orig: 128, 128
+  offset: 4, 16
+  index: -1
+yan0/yan_005
+  rotate: false
+  xy: 1163, 3399
+  size: 114, 95
+  orig: 128, 128
+  offset: 6, 27
+  index: -1
+yan0/yan_006
+  rotate: false
+  xy: 1005, 3327
+  size: 97, 82
+  orig: 128, 128
+  offset: 5, 41
+  index: -1
+yan0/yan_007
+  rotate: true
+  xy: 1026, 3412
+  size: 80, 70
+  orig: 128, 128
+  offset: 4, 54
+  index: -1
+yan1/yan_008
+  rotate: false
+  xy: 910, 3320
+  size: 93, 89
+  orig: 128, 128
+  offset: 16, 6
+  index: -1
+yan1/yan_009
+  rotate: false
+  xy: 910, 3411
+  size: 114, 112
+  orig: 128, 128
+  offset: 8, 4
+  index: -1
+yan1/yan_010
+  rotate: true
+  xy: 1152, 3724
+  size: 113, 119
+  orig: 128, 128
+  offset: 9, 4
+  index: -1
+yan1/yan_011
+  rotate: false
+  xy: 1030, 3494
+  size: 117, 117
+  orig: 128, 128
+  offset: 7, 6
+  index: -1
+yan1/yan_012
+  rotate: true
+  xy: 910, 3719
+  size: 118, 119
+  orig: 128, 128
+  offset: 5, 7
+  index: -1
+yan1/yan_013
+  rotate: false
+  xy: 910, 3525
+  size: 116, 85
+  orig: 128, 128
+  offset: 8, 39
+  index: -1
+yan1/yan_014
+  rotate: true
+  xy: 1163, 3334
+  size: 63, 59
+  orig: 128, 128
+  offset: 60, 61
+  index: -1
+yan1/yan_015
+  rotate: false
+  xy: 1273, 3836
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1

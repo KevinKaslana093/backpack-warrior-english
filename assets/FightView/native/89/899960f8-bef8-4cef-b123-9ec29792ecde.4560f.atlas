@@ -1,0 +1,160 @@
+
+player.png
+size: 2047,3974
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 1848, 3189
+  size: 49, 33
+  orig: 51, 35
+  offset: 1, 1
+  index: -1
+body_2
+  rotate: false
+  xy: 1836, 3291
+  size: 49, 33
+  orig: 49, 33
+  offset: 0, 0
+  index: -1
+body_3
+  rotate: false
+  xy: 1862, 3256
+  size: 49, 33
+  orig: 49, 33
+  offset: 0, 0
+  index: -1
+body_4
+  rotate: false
+  xy: 1887, 3291
+  size: 49, 33
+  orig: 49, 33
+  offset: 0, 0
+  index: -1
+glasses_1
+  rotate: false
+  xy: 1896, 3229
+  size: 39, 25
+  orig: 39, 25
+  offset: 0, 0
+  index: -1
+glasses_2
+  rotate: true
+  xy: 1899, 3188
+  size: 39, 34
+  orig: 39, 34
+  offset: 0, 0
+  index: -1
+head
+  rotate: true
+  xy: 1793, 3282
+  size: 42, 41
+  orig: 44, 43
+  offset: 1, 1
+  index: -1
+leg01
+  rotate: true
+  xy: 1876, 3245
+  size: 9, 18
+  orig: 11, 20
+  offset: 1, 1
+  index: -1
+leg02
+  rotate: false
+  xy: 1875, 3226
+  size: 14, 15
+  orig: 16, 17
+  offset: 1, 1
+  index: -1
+leg03
+  rotate: true
+  xy: 1854, 3243
+  size: 10, 20
+  orig: 12, 22
+  offset: 1, 1
+  index: -1
+leg04
+  rotate: true
+  xy: 1834, 3241
+  size: 12, 18
+  orig: 14, 20
+  offset: 1, 1
+  index: -1
+shadow
+  rotate: false
+  xy: 1793, 3255
+  size: 67, 25
+  orig: 72, 30
+  offset: 2, 2
+  index: -1
+tail
+  rotate: true
+  xy: 1767, 3216
+  size: 22, 34
+  orig: 22, 36
+  offset: 0, 1
+  index: -1
+zhuahen_01
+  rotate: false
+  xy: 1847, 3224
+  size: 26, 15
+  orig: 128, 32
+  offset: 15, 9
+  index: -1
+zhuahen_02
+  rotate: true
+  xy: 1736, 3216
+  size: 108, 29
+  orig: 128, 32
+  offset: 5, 2
+  index: -1
+zhuahen_03
+  rotate: true
+  xy: 1671, 3208
+  size: 116, 31
+  orig: 128, 32
+  offset: 4, 0
+  index: -1
+zhuahen_04
+  rotate: true
+  xy: 1704, 3210
+  size: 114, 30
+  orig: 128, 32
+  offset: 5, 1
+  index: -1
+zhuahen_05
+  rotate: false
+  xy: 1753, 3187
+  size: 93, 27
+  orig: 128, 32
+  offset: 21, 2
+  index: -1
+zhuahen_06
+  rotate: true
+  xy: 1767, 3240
+  size: 84, 24
+  orig: 128, 32
+  offset: 23, 4
+  index: -1
+zhuahen_07
+  rotate: false
+  xy: 1671, 3184
+  size: 80, 22
+  orig: 128, 32
+  offset: 24, 5
+  index: -1
+zhuahen_08
+  rotate: false
+  xy: 1803, 3224
+  size: 42, 15
+  orig: 128, 32
+  offset: 60, 12
+  index: -1
+zhuahen_09
+  rotate: false
+  xy: 1793, 3241
+  size: 39, 12
+  orig: 128, 32
+  offset: 62, 13
+  index: -1

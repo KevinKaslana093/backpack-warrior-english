@@ -1,0 +1,76 @@
+
+player.png
+size: 2047,3974
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/TX_sg_0000
+  rotate: true
+  xy: 1464, 3883
+  size: 85, 71
+  orig: 100, 86
+  offset: 7, 7
+  index: -1
+ef/bx
+  rotate: false
+  xy: 1537, 3884
+  size: 84, 84
+  orig: 100, 100
+  offset: 8, 8
+  index: -1
+ef/dd
+  rotate: false
+  xy: 1623, 3926
+  size: 42, 42
+  orig: 50, 50
+  offset: 4, 4
+  index: -1
+ef/tx_baodian02
+  rotate: false
+  xy: 1501, 3826
+  size: 33, 55
+  orig: 38, 76
+  offset: 2, 1
+  index: -1
+ef/tx_baodian03
+  rotate: false
+  xy: 1464, 3823
+  size: 35, 58
+  orig: 38, 76
+  offset: 1, 9
+  index: -1
+ef/tx_baodian04
+  rotate: false
+  xy: 1536, 3827
+  size: 37, 54
+  orig: 38, 76
+  offset: 1, 17
+  index: -1
+ef/tx_baodian05
+  rotate: false
+  xy: 1623, 3839
+  size: 37, 47
+  orig: 38, 76
+  offset: 1, 27
+  index: -1
+ef/tx_baodian06
+  rotate: true
+  xy: 1623, 3888
+  size: 36, 42
+  orig: 38, 76
+  offset: 2, 34
+  index: -1
+ef/tx_baodian07
+  rotate: false
+  xy: 1575, 3849
+  size: 37, 33
+  orig: 38, 76
+  offset: 1, 43
+  index: -1
+ef/tx_baodian08
+  rotate: false
+  xy: 1575, 3820
+  size: 34, 27
+  orig: 38, 76
+  offset: 2, 49
+  index: -1

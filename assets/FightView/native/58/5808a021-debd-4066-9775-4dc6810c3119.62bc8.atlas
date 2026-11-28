@@ -1,0 +1,48 @@
+
+player.png
+size: 2047,3974
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+attack_00000
+  rotate: false
+  xy: 1099, 2885
+  size: 78, 124
+  orig: 512, 512
+  offset: 126, 222
+  index: -1
+attack_00001
+  rotate: false
+  xy: 997, 3152
+  size: 178, 105
+  orig: 512, 512
+  offset: 134, 273
+  index: -1
+attack_00002
+  rotate: false
+  xy: 997, 3011
+  size: 127, 139
+  orig: 512, 512
+  offset: 238, 237
+  index: -1
+attack_00003
+  rotate: false
+  xy: 997, 2869
+  size: 100, 140
+  orig: 512, 512
+  offset: 249, 161
+  index: -1
+attack_00004
+  rotate: true
+  xy: 997, 2760
+  size: 107, 98
+  orig: 512, 512
+  offset: 241, 160
+  index: -1
+attack_00005
+  rotate: true
+  xy: 1099, 2810
+  size: 73, 77
+  orig: 512, 512
+  offset: 241, 155
+  index: -1

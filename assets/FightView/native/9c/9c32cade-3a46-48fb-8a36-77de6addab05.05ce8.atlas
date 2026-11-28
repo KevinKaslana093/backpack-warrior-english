@@ -1,0 +1,111 @@
+
+player.png
+size: 2047,3974
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+arm01
+  rotate: false
+  xy: 342, 2847
+  size: 29, 33
+  orig: 31, 35
+  offset: 1, 1
+  index: -1
+arm02
+  rotate: true
+  xy: 211, 2841
+  size: 39, 16
+  orig: 41, 18
+  offset: 1, 1
+  index: -1
+body
+  rotate: true
+  xy: 287, 2846
+  size: 34, 53
+  orig: 36, 55
+  offset: 1, 1
+  index: -1
+daodan
+  rotate: false
+  xy: 229, 2844
+  size: 56, 36
+  orig: 58, 38
+  offset: 1, 1
+  index: -1
+head
+  rotate: false
+  xy: 2, 2861
+  size: 82, 84
+  orig: 84, 86
+  offset: 1, 1
+  index: -1
+leg01
+  rotate: true
+  xy: 2, 2841
+  size: 18, 40
+  orig: 20, 42
+  offset: 1, 1
+  index: -1
+leg02
+  rotate: true
+  xy: 44, 2843
+  size: 16, 41
+  orig: 18, 43
+  offset: 1, 1
+  index: -1
+paodan_01
+  rotate: false
+  xy: 373, 2847
+  size: 27, 33
+  orig: 88, 128
+  offset: 29, 1
+  index: -1
+paodan_02
+  rotate: false
+  xy: 113, 2881
+  size: 33, 64
+  orig: 88, 128
+  offset: 28, 1
+  index: -1
+paodan_03
+  rotate: true
+  xy: 405, 2847
+  size: 45, 111
+  orig: 88, 128
+  offset: 24, 2
+  index: -1
+paodan_04
+  rotate: true
+  xy: 405, 2894
+  size: 51, 119
+  orig: 88, 128
+  offset: 19, 0
+  index: -1
+paodan_05
+  rotate: true
+  xy: 148, 2882
+  size: 63, 127
+  orig: 88, 128
+  offset: 13, 1
+  index: -1
+paodan_06
+  rotate: true
+  xy: 87, 2837
+  size: 39, 122
+  orig: 88, 128
+  offset: 28, 2
+  index: -1
+shadow
+  rotate: true
+  xy: 86, 2878
+  size: 67, 25
+  orig: 72, 30
+  offset: 2, 2
+  index: -1
+weapon
+  rotate: false
+  xy: 277, 2882
+  size: 126, 63
+  orig: 128, 65
+  offset: 1, 1
+  index: -1

@@ -1,0 +1,34 @@
+
+player.png
+size: 2047,3974
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bgGLOW_000
+  rotate: true
+  xy: 1454, 2970
+  size: 104, 241
+  orig: 128, 256
+  offset: 13, 10
+  index: -1
+bgGLOW_001
+  rotate: true
+  xy: 1696, 3076
+  size: 102, 237
+  orig: 128, 256
+  offset: 14, 10
+  index: -1
+bgGLOW_002
+  rotate: true
+  xy: 1697, 2968
+  size: 106, 232
+  orig: 128, 256
+  offset: 10, 10
+  index: -1
+bgGLOW_003
+  rotate: true
+  xy: 1454, 3076
+  size: 102, 240
+  orig: 128, 256
+  offset: 12, 10
+  index: -1

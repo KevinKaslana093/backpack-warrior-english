@@ -1,0 +1,69 @@
+
+player.png
+size: 2047,3974
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+zhuahen02_000
+  rotate: false
+  xy: 1899, 3439
+  size: 35, 21
+  orig: 170, 85
+  offset: 19, 35
+  index: -1
+zhuahen02_001
+  rotate: true
+  xy: 1770, 3344
+  size: 153, 46
+  orig: 170, 85
+  offset: 4, 23
+  index: -1
+zhuahen02_002
+  rotate: false
+  xy: 1770, 3549
+  size: 164, 49
+  orig: 170, 85
+  offset: 5, 20
+  index: -1
+zhuahen02_003
+  rotate: false
+  xy: 1770, 3499
+  size: 160, 48
+  orig: 170, 85
+  offset: 6, 21
+  index: -1
+zhuahen02_004
+  rotate: true
+  xy: 1818, 3330
+  size: 130, 43
+  orig: 170, 85
+  offset: 28, 21
+  index: -1
+zhuahen02_005
+  rotate: false
+  xy: 1818, 3462
+  size: 118, 35
+  orig: 170, 85
+  offset: 32, 27
+  index: -1
+zhuahen02_006
+  rotate: true
+  xy: 1863, 3348
+  size: 112, 34
+  orig: 170, 85
+  offset: 32, 28
+  index: -1
+zhuahen02_007
+  rotate: true
+  xy: 1899, 3380
+  size: 57, 20
+  orig: 170, 85
+  offset: 84, 41
+  index: -1
+zhuahen02_008
+  rotate: true
+  xy: 1921, 3384
+  size: 53, 17
+  orig: 170, 85
+  offset: 87, 42
+  index: -1

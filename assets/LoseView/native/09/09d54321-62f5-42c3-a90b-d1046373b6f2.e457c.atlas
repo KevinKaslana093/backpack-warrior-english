@@ -1,0 +1,48 @@
+
+shibai.png
+size: 522,416
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+b1
+  rotate: false
+  xy: 185, 140
+  size: 308, 138
+  orig: 310, 141
+  offset: 1, 1
+  index: -1
+b2
+  rotate: false
+  xy: 221, 280
+  size: 282, 134
+  orig: 285, 136
+  offset: 2, 1
+  index: -1
+bai
+  rotate: true
+  xy: 2, 320
+  size: 94, 107
+  orig: 96, 110
+  offset: 1, 2
+  index: -1
+bt
+  rotate: false
+  xy: 2, 2
+  size: 518, 136
+  orig: 520, 138
+  offset: 1, 1
+  index: -1
+shi
+  rotate: true
+  xy: 111, 320
+  size: 94, 108
+  orig: 96, 110
+  offset: 1, 1
+  index: -1
+xx
+  rotate: false
+  xy: 2, 147
+  size: 181, 171
+  orig: 183, 173
+  offset: 1, 1
+  index: -1

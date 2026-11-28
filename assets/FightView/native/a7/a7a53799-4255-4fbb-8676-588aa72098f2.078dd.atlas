@@ -1,0 +1,69 @@
+
+player.png
+size: 2047,3974
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef_glow_003
+  rotate: false
+  xy: 522, 665
+  size: 124, 125
+  orig: 128, 128
+  offset: 1, 2
+  index: -1
+ef_glow_004
+  rotate: false
+  xy: 900, 672
+  size: 115, 118
+  orig: 128, 128
+  offset: 13, 0
+  index: -1
+glow
+  rotate: true
+  xy: 648, 665
+  size: 125, 124
+  orig: 128, 128
+  offset: 1, 1
+  index: -1
+glow_1
+  rotate: false
+  xy: 774, 666
+  size: 124, 124
+  orig: 128, 128
+  offset: 3, 2
+  index: -1
+lz
+  rotate: false
+  xy: 2, 662
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+sg
+  rotate: false
+  xy: 132, 662
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+sg_1
+  rotate: false
+  xy: 262, 662
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+sg_2
+  rotate: false
+  xy: 392, 662
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+sg_3
+  rotate: false
+  xy: 1017, 685
+  size: 100, 105
+  orig: 128, 128
+  offset: 20, 7
+  index: -1

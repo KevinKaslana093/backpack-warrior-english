@@ -1,0 +1,27 @@
+
+player.png
+size: 2047,3974
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+crosslight
+  rotate: false
+  xy: 300, 3907
+  size: 35, 35
+  orig: 37, 37
+  offset: 1, 1
+  index: -1
+eff01
+  rotate: true
+  xy: 168, 3944
+  size: 14, 174
+  orig: 16, 180
+  offset: 1, 3
+  index: -1
+lightstar
+  rotate: true
+  xy: 168, 3916
+  size: 26, 130
+  orig: 30, 138
+  offset: 2, 4
+  index: -1

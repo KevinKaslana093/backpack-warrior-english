@@ -1,0 +1,62 @@
+
+player.png
+size: 2047,3974
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+qiege_01
+  rotate: false
+  xy: 723, 1718
+  size: 49, 51
+  orig: 128, 128
+  offset: 39, 38
+  index: -1
+qiege_02
+  rotate: false
+  xy: 628, 1590
+  size: 83, 83
+  orig: 128, 128
+  offset: 22, 22
+  index: -1
+qiege_03
+  rotate: false
+  xy: 628, 1675
+  size: 93, 94
+  orig: 128, 128
+  offset: 18, 18
+  index: -1
+qiege_04
+  rotate: false
+  xy: 628, 1512
+  size: 76, 76
+  orig: 128, 128
+  offset: 26, 27
+  index: -1
+qiege_05
+  rotate: true
+  xy: 706, 1523
+  size: 65, 66
+  orig: 128, 128
+  offset: 31, 31
+  index: -1
+qiege_06
+  rotate: true
+  xy: 713, 1622
+  size: 51, 53
+  orig: 128, 128
+  offset: 38, 38
+  index: -1
+qiege_07
+  rotate: true
+  xy: 723, 1680
+  size: 36, 39
+  orig: 128, 128
+  offset: 49, 48
+  index: -1
+qiege_08
+  rotate: false
+  xy: 713, 1604
+  size: 16, 16
+  orig: 128, 128
+  offset: 54, 55
+  index: -1

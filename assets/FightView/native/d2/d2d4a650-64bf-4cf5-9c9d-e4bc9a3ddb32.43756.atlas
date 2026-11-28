@@ -1,0 +1,160 @@
+
+player.png
+size: 2047,3974
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body1_1
+  rotate: false
+  xy: 121, 932
+  size: 198, 91
+  orig: 200, 93
+  offset: 1, 1
+  index: -1
+body1_2
+  rotate: false
+  xy: 2, 848
+  size: 183, 81
+  orig: 185, 83
+  offset: 1, 1
+  index: -1
+body_2_1
+  rotate: false
+  xy: 121, 1025
+  size: 200, 99
+  orig: 200, 99
+  offset: 0, 0
+  index: -1
+body_2_2
+  rotate: false
+  xy: 518, 851
+  size: 186, 93
+  orig: 186, 93
+  offset: 0, 0
+  index: -1
+body_3_1
+  rotate: false
+  xy: 323, 1028
+  size: 184, 96
+  orig: 184, 96
+  offset: 0, 0
+  index: -1
+body_3_2
+  rotate: false
+  xy: 321, 934
+  size: 171, 89
+  orig: 171, 89
+  offset: 0, 0
+  index: -1
+body_4_1
+  rotate: true
+  xy: 2, 931
+  size: 193, 117
+  orig: 193, 117
+  offset: 0, 0
+  index: -1
+body_4_2
+  rotate: false
+  xy: 343, 848
+  size: 173, 84
+  orig: 173, 84
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 509, 1052
+  size: 117, 72
+  orig: 119, 74
+  offset: 1, 1
+  index: -1
+head_2
+  rotate: false
+  xy: 494, 946
+  size: 142, 80
+  orig: 142, 80
+  offset: 0, 0
+  index: -1
+head_3
+  rotate: false
+  xy: 697, 955
+  size: 147, 104
+  orig: 147, 104
+  offset: 0, 0
+  index: -1
+head_4
+  rotate: false
+  xy: 187, 848
+  size: 154, 82
+  orig: 154, 82
+  offset: 0, 0
+  index: -1
+paodan_01
+  rotate: false
+  xy: 773, 920
+  size: 27, 33
+  orig: 88, 128
+  offset: 29, 1
+  index: -1
+paodan_02
+  rotate: false
+  xy: 846, 894
+  size: 33, 64
+  orig: 88, 128
+  offset: 28, 1
+  index: -1
+paodan_03
+  rotate: false
+  xy: 846, 960
+  size: 45, 111
+  orig: 88, 128
+  offset: 24, 2
+  index: -1
+paodan_04
+  rotate: true
+  xy: 757, 1073
+  size: 51, 119
+  orig: 88, 128
+  offset: 19, 0
+  index: -1
+paodan_05
+  rotate: true
+  xy: 628, 1061
+  size: 63, 127
+  orig: 88, 128
+  offset: 13, 1
+  index: -1
+paodan_06
+  rotate: true
+  xy: 706, 853
+  size: 39, 122
+  orig: 88, 128
+  offset: 28, 2
+  index: -1
+shadow
+  rotate: false
+  xy: 628, 1034
+  size: 67, 25
+  orig: 72, 30
+  offset: 2, 2
+  index: -1
+weapon
+  rotate: false
+  xy: 706, 904
+  size: 65, 49
+  orig: 67, 51
+  offset: 1, 1
+  index: -1
+weapon_2
+  rotate: true
+  xy: 638, 966
+  size: 66, 49
+  orig: 66, 49
+  offset: 0, 0
+  index: -1
+wheel
+  rotate: false
+  xy: 830, 854
+  size: 38, 38
+  orig: 40, 40
+  offset: 1, 1
+  index: -1

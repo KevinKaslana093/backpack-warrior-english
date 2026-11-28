@@ -1,0 +1,62 @@
+
+player.png
+size: 2047,3974
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baodian04_000
+  rotate: false
+  xy: 1388, 3420
+  size: 59, 48
+  orig: 128, 128
+  offset: 49, 16
+  index: -1
+baodian04_001
+  rotate: false
+  xy: 1288, 3448
+  size: 98, 96
+  orig: 128, 128
+  offset: 20, 8
+  index: -1
+baodian04_002
+  rotate: false
+  xy: 1288, 3546
+  size: 116, 112
+  orig: 128, 128
+  offset: 6, 4
+  index: -1
+baodian04_003
+  rotate: true
+  xy: 1288, 3337
+  size: 109, 86
+  orig: 128, 128
+  offset: 13, 22
+  index: -1
+baodian04_004
+  rotate: true
+  xy: 1376, 3312
+  size: 106, 84
+  orig: 128, 128
+  offset: 17, 27
+  index: -1
+baodian04_005
+  rotate: true
+  xy: 1406, 3554
+  size: 104, 60
+  orig: 128, 128
+  offset: 19, 52
+  index: -1
+baodian04_006
+  rotate: true
+  xy: 1406, 3470
+  size: 82, 43
+  orig: 128, 128
+  offset: 20, 69
+  index: -1
+baodian04_007
+  rotate: true
+  xy: 1451, 3487
+  size: 65, 15
+  orig: 128, 128
+  offset: 36, 75
+  index: -1

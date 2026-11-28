@@ -1,0 +1,1 @@
+{"paths":{"0":["GameView",0]},"types":["cc.Prefab"],"uuids":["58jNMLtpVPi7P+0gc9Anyp","9fVT//dchJt7ib673eu+SE","ecpdLyjvZBwrvm+cedCcQy"],"scenes":{},"redirect":[1,0,2,1],"deps":["ResPreLoad","internal"],"packs":{},"name":"GameView","importBase":"import","nativeBase":"native","debug":false,"isZip":false,"encrypted":false,"versions":{"import":[0,"d0e38"],"native":[]}}

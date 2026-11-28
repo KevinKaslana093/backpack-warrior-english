@@ -1,0 +1,20 @@
+
+gxhd.png
+size: 656,326
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+g
+  rotate: false
+  xy: 2, 7
+  size: 328, 317
+  orig: 340, 328
+  offset: 3, 9
+  index: -1
+q
+  rotate: false
+  xy: 332, 2
+  size: 322, 322
+  orig: 324, 324
+  offset: 1, 1
+  index: -1

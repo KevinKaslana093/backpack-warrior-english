@@ -1,0 +1,55 @@
+
+player.png
+size: 2047,3974
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX_S1_lizi_0061
+  rotate: true
+  xy: 1123, 2326
+  size: 44, 52
+  orig: 89, 126
+  offset: 0, 30
+  index: -1
+TX_S1_lizi_0062
+  rotate: true
+  xy: 1123, 2257
+  size: 67, 88
+  orig: 89, 126
+  offset: 0, 16
+  index: -1
+TX_S1_lizi_0063
+  rotate: false
+  xy: 1054, 2258
+  size: 67, 112
+  orig: 89, 126
+  offset: 15, 6
+  index: -1
+TX_S1_lizi_0064
+  rotate: false
+  xy: 1111, 2372
+  size: 67, 125
+  orig: 89, 126
+  offset: 20, 1
+  index: -1
+TX_S1_lizi_0065
+  rotate: false
+  xy: 985, 2244
+  size: 67, 126
+  orig: 89, 126
+  offset: 22, 0
+  index: -1
+shanguang2
+  rotate: false
+  xy: 985, 2372
+  size: 124, 125
+  orig: 150, 143
+  offset: 12, 9
+  index: -1
+xian_00000
+  rotate: true
+  xy: 1180, 2326
+  size: 171, 39
+  orig: 180, 57
+  offset: 5, 9
+  index: -1

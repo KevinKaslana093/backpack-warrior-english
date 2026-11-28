@@ -1,0 +1,41 @@
+
+player.png
+size: 2047,3974
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 1381, 489
+  size: 182, 157
+  orig: 184, 159
+  offset: 1, 1
+  index: -1
+shadow
+  rotate: false
+  xy: 1739, 491
+  size: 67, 25
+  orig: 72, 30
+  offset: 2, 2
+  index: -1
+weapon
+  rotate: false
+  xy: 1565, 486
+  size: 172, 160
+  orig: 174, 162
+  offset: 1, 1
+  index: -1
+wheel01
+  rotate: false
+  xy: 1739, 583
+  size: 63, 63
+  orig: 65, 65
+  offset: 1, 1
+  index: -1
+wheel02
+  rotate: false
+  xy: 1739, 518
+  size: 63, 63
+  orig: 65, 65
+  offset: 1, 1
+  index: -1

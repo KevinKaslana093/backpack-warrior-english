@@ -1,0 +1,83 @@
+
+player.png
+size: 2047,3974
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Smoke 009 Impact Explosion Up_00001
+  rotate: true
+  xy: 2016, 2625
+  size: 33, 8
+  orig: 100, 100
+  offset: 33, 7
+  index: -1
+Smoke 009 Impact Explosion Up_00003
+  rotate: false
+  xy: 1970, 2438
+  size: 54, 17
+  orig: 100, 100
+  offset: 22, 5
+  index: -1
+Smoke 009 Impact Explosion Up_00005
+  rotate: true
+  xy: 2009, 2460
+  size: 63, 20
+  orig: 100, 100
+  offset: 18, 4
+  index: -1
+Smoke 009 Impact Explosion Up_00007
+  rotate: true
+  xy: 1970, 2457
+  size: 64, 20
+  orig: 100, 100
+  offset: 17, 4
+  index: -1
+Smoke 009 Impact Explosion Up_00009
+  rotate: true
+  xy: 1993, 2593
+  size: 65, 21
+  orig: 100, 100
+  offset: 17, 3
+  index: -1
+Smoke 009 Impact Explosion Up_00011
+  rotate: true
+  xy: 1970, 2523
+  size: 66, 21
+  orig: 100, 100
+  offset: 16, 3
+  index: -1
+Smoke 009 Impact Explosion Up_00013
+  rotate: true
+  xy: 1970, 2591
+  size: 67, 21
+  orig: 100, 100
+  offset: 15, 3
+  index: -1
+Smoke 009 Impact Explosion Up_00015
+  rotate: true
+  xy: 1993, 2525
+  size: 66, 18
+  orig: 100, 100
+  offset: 15, 3
+  index: -1
+Smoke 009 Impact Explosion Up_00017
+  rotate: true
+  xy: 2013, 2526
+  size: 65, 16
+  orig: 100, 100
+  offset: 15, 3
+  index: -1
+Smoke 009 Impact Explosion Up_00019
+  rotate: true
+  xy: 1992, 2457
+  size: 64, 15
+  orig: 100, 100
+  offset: 16, 4
+  index: -1
+dilie
+  rotate: true
+  xy: 1713, 2407
+  size: 251, 255
+  orig: 256, 256
+  offset: 4, 1
+  index: -1

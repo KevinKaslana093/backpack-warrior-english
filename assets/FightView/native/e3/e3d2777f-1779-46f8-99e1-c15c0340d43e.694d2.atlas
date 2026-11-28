@@ -1,0 +1,13 @@
+
+shengji.png
+size: 24,27
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jt3
+  rotate: false
+  xy: 2, 2
+  size: 20, 23
+  orig: 26, 28
+  offset: 3, 2
+  index: -1

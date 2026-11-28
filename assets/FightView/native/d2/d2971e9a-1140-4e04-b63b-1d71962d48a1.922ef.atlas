@@ -1,0 +1,13 @@
+
+player.png
+size: 2047,3974
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+circle_attack
+  rotate: false
+  xy: 1990, 2
+  size: 45, 46
+  orig: 64, 64
+  offset: 10, 9
+  index: -1

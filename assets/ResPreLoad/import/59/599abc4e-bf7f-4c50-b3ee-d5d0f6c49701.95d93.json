@@ -1,0 +1,1 @@
+[1,0,0,[["cc.TextAsset",["_name","text"],1]],[[0,0,1,3]],[[0,"ShopCoins","金币数量,需要多少钻石购买,视频次数,名称,金币图片路径,唯一label\r\ncoinAmount,diamondRequired,rvCount,title,iconCoinPath,label\r\n1000,0,1,Coin Pile,sprite/jb1,shopCoin2\r\n100,0,0,Coin Stack,sprite/jb1-1,shopCoin0\r\n400,80,0,Coin Bag,sprite/jb2,shopCoin1\r\n"]],0,0,[],[],[]]

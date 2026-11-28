@@ -1,0 +1,125 @@
+
+player.png
+size: 2047,3974
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baozha_000
+  rotate: true
+  xy: 1784, 822
+  size: 99, 103
+  orig: 128, 128
+  offset: 17, 2
+  index: -1
+baozha_001
+  rotate: true
+  xy: 1897, 984
+  size: 104, 108
+  orig: 128, 128
+  offset: 15, 2
+  index: -1
+baozha_002
+  rotate: true
+  xy: 1903, 1090
+  size: 108, 112
+  orig: 128, 128
+  offset: 13, 4
+  index: -1
+baozha_003
+  rotate: true
+  xy: 1784, 1091
+  size: 112, 117
+  orig: 128, 128
+  offset: 11, 3
+  index: -1
+baozha_004
+  rotate: false
+  xy: 1908, 1440
+  size: 116, 117
+  orig: 128, 128
+  offset: 8, 4
+  index: -1
+baozha_005
+  rotate: false
+  xy: 1907, 1200
+  size: 117, 119
+  orig: 128, 128
+  offset: 8, 4
+  index: -1
+baozha_006
+  rotate: false
+  xy: 1784, 1318
+  size: 121, 118
+  orig: 128, 128
+  offset: 6, 5
+  index: -1
+baozha_007
+  rotate: false
+  xy: 1784, 1438
+  size: 122, 119
+  orig: 128, 128
+  offset: 4, 5
+  index: -1
+baozha_008
+  rotate: true
+  xy: 1784, 1205
+  size: 111, 119
+  orig: 128, 128
+  offset: 4, 7
+  index: -1
+baozha_009
+  rotate: false
+  xy: 1908, 1321
+  size: 113, 117
+  orig: 128, 128
+  offset: 1, 10
+  index: -1
+baozha_010
+  rotate: false
+  xy: 1784, 994
+  size: 111, 95
+  orig: 128, 128
+  offset: 2, 29
+  index: -1
+baozha_011
+  rotate: false
+  xy: 1784, 923
+  size: 108, 69
+  orig: 128, 128
+  offset: 4, 29
+  index: -1
+baozha_012
+  rotate: false
+  xy: 1894, 921
+  size: 108, 61
+  orig: 128, 128
+  offset: 4, 35
+  index: -1
+baozha_013
+  rotate: false
+  xy: 1889, 866
+  size: 87, 53
+  orig: 128, 128
+  offset: 22, 41
+  index: -1
+baozha_014
+  rotate: true
+  xy: 1978, 867
+  size: 52, 43
+  orig: 128, 128
+  offset: 25, 40
+  index: -1
+baozha_015
+  rotate: true
+  xy: 1978, 841
+  size: 24, 40
+  orig: 128, 128
+  offset: 52, 42
+  index: -1
+glow
+  rotate: false
+  xy: 1889, 800
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
